@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لما شقوره | Lama Shaqura</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<!-- ============================================================
+     المحتوى كله هون. عدّلي النصوص بين علامات التنصيص فقط.
+     ar = العربي ، en = الإنجليزي
+     ============================================================ -->
+<script>
+const CONTENT = {
+  name: { ar: "لما شقوره", en: "Lama Shaqura" },
+  initials: "LS",
+  photo: "images/photo.jpg",
+  email: "lamashagoura2005@gmail.com",
+  linkedin: "https://www.linkedin.com/in/lama-shaqura-2a41a4361",
+  github: "",          // اتركيه فاضي ليبقى مخفي
+  tableau: "",         // رابط Tableau Public
+
+  title: { ar: "تحليل البيانات وذكاء الأعمال", en: "Data Analysis & Business Intelligence" },
+
+  about: {
+    ar: "طالبة هندسة أنظمة حاسوب في جامعة الأزهر - غزة، ومتدربة في تحليل البيانات وذكاء الأعمال. شدّني المجال لأنه بيجمع بين خلفيتي الهندسية والتفكير التحليلي، وبيخليني أحوّل البيانات الخام لمعلومات واضحة تدعم اتخاذ القرار. بشتغل على تنظيف البيانات، واستعلامات SQL، وبناء لوحات المعلومات بـ Power BI وTableau. بطمح أطوّر مهاراتي بمشاريع حقيقية من خلال تدريب أو وظيفة أو عمل حر عن بُعد.",
+    en: "I am a Computer Systems Engineering student at Al-Azhar University - Gaza and a Data Analysis & Business Intelligence trainee. I was drawn to the field because it combines my engineering background with analytical thinking, and lets me turn raw data into clear insights that support decision-making. I work on data cleaning, SQL queries, and building dashboards with Power BI and Tableau. I aim to grow my skills through real-world projects, whether in an internship, a job, or remote freelance work."
+  },
+
+  skills: [
+    { group: { ar: "تحليل البيانات", en: "Data Analysis" },
+      items: ["Excel", "Advanced Excel", "SQL", "Data Cleaning", "Data Analysis", "Statistics"] },
+    { group: { ar: "ذكاء الأعمال والتصوير البياني", en: "BI & Visualization" },
+      items: ["Power BI", "DAX", "Power Query", "Tableau", "Dashboard Design", "Data Visualization"] },
+    { group: { ar: "أدوات وبرمجة", en: "Tools & Programming" },
+      items: ["Python", "Git / GitHub", "Database Design"] },
+    { group: { ar: "مهارات شخصية", en: "Soft Skills" },
+      items: [
+        { ar: "حل المشكلات", en: "Problem Solving" },
+        { ar: "التفكير التحليلي", en: "Analytical Thinking" },
+        { ar: "التواصل", en: "Communication" },
+        { ar: "العمل ضمن فريق", en: "Teamwork" },
+        { ar: "إدارة الوقت", en: "Time Management" }
+      ] }
+  ],
+
+  education: {
+    university: { ar: "جامعة الأزهر - غزة", en: "Al-Azhar University - Gaza" },
+    major: { ar: "هندسة أنظمة الحاسوب", en: "Computer Systems Engineering" },
+    status: { ar: "طالبة", en: "Student" }
+  },
+
+  method: [
+    { ar: ["جمع البيانات", "فهم السؤال وتحديد مصادر البيانات."], en: ["Collect", "Understand the question and identify data sources."] },
+    { ar: ["التنظيف", "معالجة القيم الناقصة والمكررة والأخطاء."], en: ["Clean", "Handle missing values, duplicates and errors."] },
+    { ar: ["التحليل", "استكشاف الأنماط والإجابة على الأسئلة."], en: ["Analyze", "Explore patterns and answer the questions."] },
+    { ar: ["التصوير البياني", "عرض النتائج بلوحات معلومات واضحة."], en: ["Visualize", "Present results in clear dashboards."] },
+    { ar: ["التوصيات", "تحويل النتائج لخطوات عملية."], en: ["Recommend", "Turn findings into practical actions."] }
+  ],
+
+  /* المشاريع
+     لما تخلصي مشروع، استبدلي سطر الفئة بهاد القالب وعبّيه:
+
+     { category: "SQL",
+       title:          { ar: "[عنوان المشروع]", en: "[Project title]" },
+       problem:        { ar: "[المشكلة]",       en: "[Problem]" },
+       data:           { ar: "[البيانات]",      en: "[Data]" },
+       tools:          { ar: "[الأدوات]",       en: "[Tools]" },
+       steps:          { ar: "[الخطوات]",       en: "[Steps]" },
+       findings:       { ar: "[أهم النتائج]",   en: "[Key findings]" },
+       recommendation: { ar: "[التوصية]",       en: "[Recommendation]" },
+       image: "images/project1.jpg",
+       link:  "" },
+  */
+  projects: [
+    { category: "Data Cleaning", soon: true },
+    { category: "SQL", soon: true },
+    { category: "Advanced Excel", soon: true },
+    { category: "Tableau", soon: true },
+    { category: "Power BI", soon: true }
+  ]
+};
+</script>
+
+<style>
+  :root{--main:#6B1E45;--pink:#D4537E;--bg:#FDF7F9;--text:#3A1F2B;--card:#fff;--line:#F1DCE4}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:110px}
+  body{font-family:'Tajawal',Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.8}
+  a{color:var(--main)}
+  header{position:sticky;top:0;z-index:5;background:rgba(253,247,249,.96);border-bottom:1px solid var(--line)}
+  .bar{max-width:1050px;margin:auto;padding:10px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+  .brand{font-weight:800;color:var(--main);margin-inline-end:auto}
+  nav{display:flex;gap:16px;overflow-x:auto;white-space:nowrap;order:3;width:100%;font-size:15px}
+  nav a{text-decoration:none;color:var(--text)}
+  nav a:hover{color:var(--pink)}
+  button{font-family:inherit;font-size:15px;cursor:pointer;border:1px solid var(--main);background:transparent;color:var(--main);border-radius:30px;padding:5px 18px}
+  button.on,button:hover{background:var(--main);color:#fff}
+  section{max-width:1050px;margin:auto;padding:56px 20px}
+  h2{color:var(--main);font-size:28px;margin-bottom:24px}
+  h2::after{content:"";display:block;width:50px;height:4px;background:var(--pink);border-radius:4px;margin-top:6px}
+  .hero{text-align:center;padding-top:60px}
+  .avatar{width:150px;height:150px;border-radius:50%;margin:0 auto 20px;background:var(--main);color:#fff;display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:700;overflow:hidden;border:5px solid var(--line)}
+  .avatar img{width:100%;height:100%;object-fit:cover}
+  h1{color:var(--main);font-size:clamp(32px,7vw,52px);line-height:1.3}
+  h1 span{display:block;font-size:.6em;color:var(--pink);font-weight:500}
+  .hero p{font-size:20px;margin:10px 0 22px}
+  .btn{display:inline-block;text-decoration:none;border-radius:30px;padding:9px 24px;margin:5px;border:1px solid var(--main)}
+  .btn.fill{background:var(--main);color:#fff}
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(107,30,69,.12)}
+  h3{color:var(--main);font-size:19px;margin-bottom:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:#FBEAF0;color:#72243E;border-radius:20px;padding:2px 13px;font-size:15px}
+  .num{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--pink);color:#fff;align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+  .soon{text-align:center;border-style:dashed;border-color:var(--pink);padding:38px 22px}
+  .project img{width:100%;border-radius:10px;margin-bottom:12px}
+  .project dt{font-weight:700;color:var(--pink);margin-top:8px}
+  footer{text-align:center;padding:26px;border-top:1px solid var(--line);font-size:14px}
+  #top{position:fixed;bottom:20px;inset-inline-end:20px;background:var(--main);color:#fff;width:44px;height:44px;padding:0;font-size:20px;display:none}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.card{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand" dir="ltr">LS</div>
+    <button id="lang" type="button"></button>
+    <nav id="nav"></nav>
+  </div>
+</header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<button id="top" type="button" aria-label="Back to top">↑</button>
+
+<script>
+const UI = {
+  ar:{toggle:"English",about:"نبذة عني",skills:"المهارات",education:"التعليم",method:"منهجية عملي",projects:"المشاريع",contact:"التواصل",home:"الرئيسية",all:"الكل",soon:"قريباً",soonText:"مشروع قيد التحضير",view:"مشاريعي",reach:"تواصل معي",email:"الإيميل",link:"رابط المشروع",problem:"المشكلة",data:"البيانات",tools:"الأدوات",steps:"الخطوات",findings:"أهم النتائج",recommendation:"التوصية"},
+  en:{toggle:"العربية",about:"About",skills:"Skills",education:"Education",method:"My Process",projects:"Projects",contact:"Contact",home:"Home",all:"All",soon:"Coming soon",soonText:"Project in progress",view:"My projects",reach:"Contact me",email:"Email",link:"Project link",problem:"Problem",data:"Data",tools:"Tools",steps:"Steps",findings:"Key findings",recommendation:"Recommendation"}
+};
+let lang = "ar", filter = "all";
+try { lang = localStorage.getItem("lang") || "ar"; } catch(e) {}
+
+const C = CONTENT;
+const $ = id => document.getElementById(id);
+const t = v => typeof v === "string" ? v : v[lang];
+const section = (id, body) => `<section id="${id}" class="reveal"><h2>${UI[lang][id]}</h2>${body}</section>`;
+
+function projectCards(){
+  const u = UI[lang];
+  return C.projects.filter(p => filter === "all" || p.category === filter).map(p => p.soon
+    ? `<article class="card soon"><span class="chip" dir="ltr">${p.category}</span><h3 style="margin-top:12px">${u.soon}</h3><p>${u.soonText}</p></article>`
+    : `<article class="card project">
+        ${p.image ? `<img src="${p.image}" alt="${t(p.title)}" onerror="this.remove()">` : ""}
+        <span class="chip" dir="ltr">${p.category}</span><h3>${t(p.title)}</h3>
+        <dl>${["problem","data","tools","steps","findings","recommendation"].map(k => `<dt>${u[k]}</dt><dd>${t(p[k])}</dd>`).join("")}</dl>
+        ${p.link ? `<a class="btn" href="${p.link}" target="_blank" rel="noopener">${u.link}</a>` : ""}
+      </article>`).join("");
+}
+
+function filterButtons(){
+  return ["all", ...new Set(C.projects.map(p => p.category))].map(c =>
+    `<button type="button" data-f="${c}" class="${c === filter ? "on" : ""}" aria-pressed="${c === filter}">${c === "all" ? UI[lang].all : c}</button>`).join("");
+}
+
+const observer = "IntersectionObserver" in window
+  ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); observer.unobserve(e.target); } }), {threshold: .08})
+  : null;
+
+function render(){
+  const u = UI[lang], e = C.education;
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  $("lang").textContent = u.toggle;
+  $("nav").innerHTML = ["home","about","skills","education","method","projects","contact"].map(id => `<a href="#${id}">${u[id]}</a>`).join("");
+
+  const links = [
+    [u.email, C.email && "mailto:" + C.email],
+    ["LinkedIn", C.linkedin], ["GitHub", C.github], ["Tableau Public", C.tableau]
+  ].filter(l => l[1]);
+
+  $("app").innerHTML = `
+  <section id="home" class="hero">
+    <div class="avatar"><img src="${C.photo}" alt="${t(C.name)}" onerror="this.parentNode.textContent=CONTENT.initials"></div>
+    <h1>${C.name.ar}<span lang="en" dir="ltr">${C.name.en}</span></h1>
+    <p>${t(C.title)}</p>
+    <a class="btn fill" href="#projects">${u.view}</a><a class="btn" href="#contact">${u.reach}</a>
+  </section>
+  ${section("about", `<div class="card"><p>${t(C.about)}</p></div>`)}
+  ${section("skills", `<div class="grid">${C.skills.map(g => `<div class="card"><h3>${t(g.group)}</h3><div class="chips">${g.items.map(i => `<span class="chip">${t(i)}</span>`).join("")}</div></div>`).join("")}</div>`)}
+  ${section("education", `<div class="card"><h3>${t(e.university)}</h3><p>${t(e.major)}</p><span class="chip">${t(e.status)}</span></div>`)}
+  ${section("method", `<div class="grid">${C.method.map((m,i) => `<div class="card"><span class="num">${i+1}</span><h3>${m[lang][0]}</h3><p>${m[lang][1]}</p></div>`).join("")}</div>`)}
+  ${section("projects", `<div class="filters" id="filters">${filterButtons()}</div><div class="grid" id="cards">${projectCards()}</div>`)}
+  ${section("contact", `<div class="card" style="text-align:center">${links.map(l => `<a class="btn" href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join("")}<p dir="ltr" style="margin-top:12px">${C.email}</p></div>`)}`;
+
+  $("foot").textContent = "© " + new Date().getFullYear() + " " + t(C.name);
+  document.querySelectorAll(".reveal").forEach(s => observer ? observer.observe(s) : s.classList.add("in"));
+}
+
+$("lang").onclick = () => {
+  lang = lang === "ar" ? "en" : "ar";
+  try { localStorage.setItem("lang", lang); } catch(e) {}
+  render();
+};
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("[data-f]");
+  if (!b) return;
+  filter = b.dataset.f;
+  $("filters").innerHTML = filterButtons();
+  $("cards").innerHTML = projectCards();
+});
+window.addEventListener("scroll", () => $("top").style.display = scrollY > 400 ? "block" : "none");
+$("top").onclick = () => scrollTo({top: 0});
+render();
+</script>
+</body>
+</html>
