@@ -1,1 +1,1 @@
-# LamaShaquraio.github
+# LamaShaqura.github.io
